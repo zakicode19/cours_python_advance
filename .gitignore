@@ -1,3 +1,4 @@
 venv
 bdd_cours_python_avance
 *.json
+src/bdd/__pycache__/db.cpython-312.pyc
